@@ -24,6 +24,10 @@ app.use(cors({
 
 app.use(bodyParser.json())
 
+app.get('/', (req, res) =>{
+  res.json({ "message": "hola mundo 🚀" })
+})
+
 app.use("/auth", authRoutes)
 
 const PORT = process.env.PORT || 3001;
